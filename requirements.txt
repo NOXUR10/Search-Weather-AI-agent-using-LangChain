@@ -1,0 +1,9 @@
+langchain
+langchain-classic
+langchain-community
+langchain-openrouter
+ddgs
+langsmith
+requests
+python-dotenv
+streamlit
